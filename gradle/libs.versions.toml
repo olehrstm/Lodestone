@@ -8,7 +8,7 @@ adventure-text-minimessage = "5.2.0"
 kotest = "6.2.6"
 
 spotless = "8.10.4"
-detekt = "2.0.0-alpha.6"
+detekt = "2.0.0-alpha.7"
 
 [libraries]
 kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinx-coroutines" }
