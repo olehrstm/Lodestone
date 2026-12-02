@@ -1,5 +1,5 @@
 [versions]
-kotlin-jvm = "2.4.21"
+kotlin-jvm = "2.5.0"
 kotlinx-coroutines = "1.11.0"
 
 minestom = "2026.10.07-26.2"
